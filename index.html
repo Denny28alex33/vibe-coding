@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bohao Wang | Interactive Portfolio</title>
+    <!-- 引入 Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- 星空背景 Canvas -->
+    <canvas id="starfield"></canvas>
+
+    <!-- 主視覺內容區塊 -->
+    <main class="container">
+        <!-- 玻璃擬物化卡片 -->
+        <div class="glass-card">
+            <div class="profile-section">
+                <!-- 可以替換成您的真實頭像圖片網址 -->
+                <div class="avatar">
+                    <img src="https://api.dicebear.com/7.x/notionists/svg?seed=Bohao&backgroundColor=transparent" alt="Bohao Wang">
+                </div>
+                <h1 class="name">Bohao Wang</h1>
+                <p class="title">Creative Developer & Tech Enthusiast</p>
+                <p class="bio">Passionate about crafting dynamic, interactive, and visually stunning web experiences. I love exploring the intersection of design and technology.</p>
+            </div>
+
+            <!-- 技能標籤區 -->
+            <div class="skills-section">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Canvas API</span>
+                <span class="skill-tag">UI/UX</span>
+                <span class="skill-tag">Git</span>
+            </div>
+
+            <!-- 社群連結按鈕區 -->
+            <div class="social-links">
+                <a href="#" class="social-btn" title="GitHub">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-btn" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="social-btn" title="Email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <script src="main.js"></script>
+</body>
+</html>
